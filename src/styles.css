@@ -162,7 +162,6 @@ b { font-weight: 650; }
 .facts svg { color: var(--accent); flex: none; }
 
 /* ride */
-.sos { background: var(--danger); color: #fff; font-weight: 800; border-radius: 50%; width: 54px; height: 54px; text-align: center; letter-spacing: .02em; box-shadow: 0 4px 14px rgba(217,48,37,.4); flex: none; }
 .destline { display: flex; align-items: center; gap: 8px; }
 .progress { height: 6px; border-radius: 3px; background: var(--line); overflow: hidden; }
 .progress i { display: block; height: 100%; background: var(--accent); }

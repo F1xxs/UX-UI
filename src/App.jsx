@@ -404,13 +404,12 @@ function Ride({ s, go, set, progRef, help, toast }) {
             <h2 className="h big">Príchod {clock(s.arrive)}</h2>
             <p className="muted"><b>{left} min</b> · {km} km do cieľa</p>
           </div>
-          <button className="sos" onClick={help} aria-label="Núdzová pomoc">SOS</button>
         </div>
         <div className="destline"><I.Pin /> <b>{s.dest.name}</b></div>
         <div className="progress" role="progressbar" aria-valuenow={Math.round(p * 100)} aria-valuemin="0" aria-valuemax="100"><i style={{ width: p * 100 + '%' }} /></div>
         <div className="between small muted"><span>Rýchlosť: {speed} km/h</span><span>Jazda prebieha autonómne</span></div>
         <div className="two">
-          <button className="btn ghost" onClick={help}><I.Phone /> Pomoc</button>
+          <button className="btn danger-solid" onClick={help}><I.Phone /> Pomoc</button>
           <button className="btn ghost" onClick={() => toast('Kabína: ' + (s.cfg ? s.cfg.temp + ' °C' : '21 °C'))}><I.Gear /> Kabína</button>
         </div>
       </Sheet>
